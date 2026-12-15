@@ -85,9 +85,25 @@ export default function ToolPage() {
             </div>
           )}
 
-          {tool.description.map((para) => (
-            <p key={para} className="mt-5 text-base leading-7 text-slate-500">{para}</p>
-          ))}
+          {tool.description.map((para) => {
+            // Paragraphs may contain markdown-style links: [label](https://...)
+            const parts = para.split(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/);
+            return (
+              <p key={para} className="mt-5 text-base leading-7 text-slate-500">
+                {parts.map((part, i) => {
+                  if (i % 3 === 2) return null;
+                  if (i % 3 === 1) {
+                    return (
+                      <a key={i} href={parts[i + 1]} target="_blank" rel="noopener noreferrer" className="font-semibold text-[#00A3E0] hover:underline">
+                        {part}
+                      </a>
+                    );
+                  }
+                  return part;
+                })}
+              </p>
+            );
+          })}
 
           <div className="mt-6 flex flex-wrap gap-3">
             {tool.examplesPath && (

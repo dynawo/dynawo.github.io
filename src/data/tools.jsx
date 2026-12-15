@@ -123,18 +123,18 @@ export const tools = [
     status: "Under development",
     solver: null,
     description: [
-      "DynaStream runs Dynawo simulations in real time, for power system digital twins and hardware-in-the-loop applications. It enables continuous synchronization with live operational data for real-time decision support.",
+      "DynaStream runs Dynawo simulations in real time, for power system digital twins and training applications. It enables closed-loop integration with external software systems.",
+      "DynaStream is the grid simulator used in the [Twin-CR](https://github.com/rte-france/Twin-CR) project of cyber-physical real-time simulation of the electrical grid.",
     ],
     useCases: [
       "Power system digital twins",
-      "Hardware-in-the-loop testing",
-      "Real-time decision support",
+      "Smart assistants testing and integration",
+      "Training simulators",
     ],
     examplesPath: "RT",
-    examplesIntro: "Real-time examples on the Nordic test system, together with Python testing tools to exchange data with a running simulation.",
+    examplesIntro: "Real-time examples on the Nordic test system.",
     examples: [
       { name: "Nordic", desc: "Nordic test system run with an internal or an external clock", path: "Nordic" },
-      { name: "rt-testing-tools", desc: "Python ZeroMQ client, server and subscriber scripts for real-time testing", path: "rt-testing-tools" },
     ],
   },
   {

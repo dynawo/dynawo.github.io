@@ -186,7 +186,7 @@ export default function ArchitecturePage() {
               },
               {
                 name: "DynaStream", icon: <Clock size={22} />, color: "text-cyan-600", bg: "bg-cyan-50", border: "border-cyan-200",
-                desc: "Real-time simulation for power system digital twins and hardware-in-the-loop applications. Enables continuous synchronization with live operational data for real-time decision support. Currently under development.",
+                desc: "Real-time simulation for power system digital twins and training applications. Enables closed-loop integration with external software systems. Currently under development.",
               },
               {
                 name: "DySym", icon: "↯", color: "text-red-600", bg: "bg-red-50", border: "border-red-200",
