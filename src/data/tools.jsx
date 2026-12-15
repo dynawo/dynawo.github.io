@@ -167,6 +167,7 @@ export const tools = [
     solver: null,
     description: [
       "DynaWave performs quasi-EMT simulations for grids with a high penetration of power electronics (converters, HVDC links, renewables). It is more detailed than classical phasor-domain tools, yet less complex than full electromagnetic transient simulation.",
+      "DynaWave is developed within the [BIGER](https://cresym.eu/biger/) project.",
     ],
     useCases: [
       "Converter-dominated grids",
